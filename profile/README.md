@@ -62,6 +62,17 @@
         <a href="https://github.com/fluyeporlaweb/prospectforge"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/prospectforge?style=flat" alt="last commit"></a>
       </p>
     </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">
+        <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-webs-utiles/main/.github/assets/logo.png" width="96" alt="awesome-webs-utiles logo">
+      </a>
+      <h3><a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">awesome-webs-utiles</a></h3>
+      <p>Useful free websites that run in your browser, hand-verified.<br><em>Webs útiles y gratis, verificadas a mano.</em></p>
+      <p>
+        <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/stars/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="stars"></a>
+        <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="last commit"></a>
+      </p>
+    </td>
   </tr>
 </table>
 
