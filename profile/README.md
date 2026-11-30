@@ -29,7 +29,7 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/fluyeporlaweb/awesome-design-stack">
         <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-design-stack/main/.github/assets/logo.png" width="96" alt="awesome-design-stack logo">
       </a>
@@ -40,7 +40,7 @@
         <a href="https://github.com/fluyeporlaweb/awesome-design-stack"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/awesome-design-stack?style=flat" alt="last commit"></a>
       </p>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/fluyeporlaweb/ai-agent-tools">
         <img src="https://raw.githubusercontent.com/fluyeporlaweb/ai-agent-tools/main/.github/assets/logo.png" width="96" alt="ai-agent-tools logo">
       </a>
@@ -51,7 +51,9 @@
         <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/ai-agent-tools?style=flat" alt="last commit"></a>
       </p>
     </td>
-    <td align="center" valign="top" width="33%">
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/fluyeporlaweb/prospectforge">
         <img src="prospectforge.png" width="96" alt="prospectforge logo">
       </a>
@@ -62,7 +64,7 @@
         <a href="https://github.com/fluyeporlaweb/prospectforge"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/prospectforge?style=flat" alt="last commit"></a>
       </p>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">
         <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-webs-utiles/main/.github/assets/logo.png" width="96" alt="awesome-webs-utiles logo">
       </a>
@@ -80,11 +82,11 @@
 
 We review unusual websites, GitHub repos and web apps in short videos. The write-ups and links live on [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github). Follow along on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb).
 
-Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Los artículos y los enlaces están en la web.
+Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Los artículos y los enlaces están en la web, y las webs de los vídeos se recopilan en [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles).
 
 ## Sponsor
 
-To sponsor a list, feature your brand, or start a collaboration, write to [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com) or visit [fluyeporlaweb.com/patrocina](https://fluyeporlaweb.com/patrocina?src=github).
+To sponsor a list, feature your brand, or start a collaboration, write to [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
 
 ## Links
 
@@ -92,4 +94,4 @@ To sponsor a list, feature your brand, or start a collaboration, write to [colab
 - GitHub: [github.com/fluyeporlaweb](https://github.com/fluyeporlaweb)
 - X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
 - Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
-- Email: [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com)
+- Email: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
