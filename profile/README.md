@@ -8,7 +8,7 @@
 
 <p align="center">
   Tools and curated lists that help brands, growth teams and creators get discovered.<br>
-  <em>Herramientas open source de marketing y flujos de IA.</em>
+  <em>Herramientas open source de marketing y flujos de IA.</em><br>Webs útiles, herramientas de IA gratis y repos de GitHub, comprobados a mano y explicados en español.
 </p>
 
 <p align="center">
@@ -20,9 +20,9 @@
   &nbsp;·&nbsp;
   <a href="https://t.me/fluyeporlaweb">Telegram</a>
   &nbsp;·&nbsp;
-  <a href="https://fluyeporlaweb.com/patrocina?src=github">Sponsor</a>
+  <a href="https://fluyeporlaweb.com/?src=github#colaboraciones">Sponsor</a>
   &nbsp;·&nbsp;
-  <a href="mailto:colab@fluyeporlaweb.com">colab@fluyeporlaweb.com</a>
+  <a href="mailto:fluyeporlaweb@gmail.com">fluyeporlaweb@gmail.com</a>
 </p>
 
 ## Featured
@@ -94,4 +94,9 @@ To sponsor a list, feature your brand, or start a collaboration, write to [fluye
 - GitHub: [github.com/fluyeporlaweb](https://github.com/fluyeporlaweb)
 - X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
 - Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
+- YouTube: [@fluyeporlaweb](https://www.youtube.com/@fluyeporlaweb)
+- TikTok: [@fluyeporlaweb](https://www.tiktok.com/@fluyeporlaweb)
+- Instagram: [@fluyeporlaweb](https://www.instagram.com/fluyeporlaweb/)
+- Useful websites / Webs útiles: [fluyeporlaweb.com/webs](https://fluyeporlaweb.com/webs/)
+- GitHub repos worth knowing / Repos de GitHub: [fluyeporlaweb.com/repos](https://fluyeporlaweb.com/repos/)
 - Email: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
