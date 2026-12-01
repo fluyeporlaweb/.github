@@ -4,11 +4,12 @@
 
 <h1 align="center">fluyeporlaweb</h1>
 
-<p align="center"><strong>Open-source marketing tools &amp; AI workflows</strong></p>
+<p align="center"><strong>Open-source marketing, AEO &amp; organic distribution for AI brands and tools</strong></p>
 
 <p align="center">
-  Tools and curated lists that help brands, growth teams and creators get discovered.<br>
-  <em>Herramientas open source de marketing y flujos de IA.</em><br>Webs útiles, herramientas de IA gratis y repos de GitHub, comprobados a mano y explicados en español.
+  <em>Análisis diario de herramientas IA, repos y webs útiles para dominar internet.</em><br>
+  We publish curated lists and open-source marketing tools so AI products get found on GitHub, Google and AI answers, and we review AI tools, repos and useful websites every day.<br>
+  Webs útiles, herramientas de IA y repos de GitHub, comprobados a mano y explicados en español.
 </p>
 
 <p align="center">
@@ -20,7 +21,7 @@
   &nbsp;·&nbsp;
   <a href="https://t.me/fluyeporlaweb">Telegram</a>
   &nbsp;·&nbsp;
-  <a href="https://fluyeporlaweb.com/?src=github#colaboraciones">Sponsor</a>
+  <a href="https://fluyeporlaweb.com/?src=github#colaboraciones">Work with us</a>
   &nbsp;·&nbsp;
   <a href="mailto:fluyeporlaweb@gmail.com">fluyeporlaweb@gmail.com</a>
 </p>
@@ -84,9 +85,19 @@ We review unusual websites, GitHub repos and web apps in short videos. The write
 
 Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Los artículos y los enlaces están en la web, y las webs de los vídeos se recopilan en [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles).
 
-## Sponsor
+## What we do / Qué hacemos
 
-To sponsor a list, feature your brand, or start a collaboration, write to [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
+- **Curated lists** that developers, founders and marketers use: web design resources ([awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack)), AI agent tools and MCP servers ([ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools)) and useful free websites in Spanish ([awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles)). Every link is checked.
+- **Open-source marketing tools**, such as [prospectforge](https://github.com/fluyeporlaweb/prospectforge) for B2B lead qualification.
+- **AEO and organic distribution**: READMEs, `llms.txt` and FAQs written so search engines and AI assistants can quote them, plus daily reviews on [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github), X and Telegram.
+
+Listas curadas, herramientas open source de marketing y distribución orgánica (SEO y AEO) para marcas y herramientas de IA.
+
+## Work with us / Colaboraciones
+
+AI brands and tool makers: to get your product reviewed, to propose it for a list (it has to meet that list's inclusion criteria), or to talk about AEO and organic distribution, write to [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
+
+Marcas y herramientas de IA: para una review, proponer vuestra herramienta para una lista o hablar de AEO y distribución orgánica, escribid a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
 
 ## Links
 
