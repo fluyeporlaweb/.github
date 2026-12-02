@@ -28,8 +28,45 @@
 
 ## Featured
 
+Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools**, **gh500index** and **apify-marketing-actors**. All of them are updated by daily jobs.
+
 <table>
   <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/fluyeporlaweb/ai-agent-tools">
+        <img src="https://raw.githubusercontent.com/fluyeporlaweb/ai-agent-tools/main/.github/assets/logo.png" width="96" alt="ai-agent-tools logo">
+      </a>
+      <h3><a href="https://github.com/fluyeporlaweb/ai-agent-tools">ai-agent-tools</a></h3>
+      <p>303 open source AI agents, agent skills and MCP servers in 16 categories, link-checked weekly. English &amp; Español.</p>
+      <p>
+        <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/stars/fluyeporlaweb/ai-agent-tools?style=flat" alt="stars"></a>
+        <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/ai-agent-tools?style=flat" alt="last commit"></a>
+      </p>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/fluyeporlaweb/gh500index">
+        <img src="gh500index.png" width="96" alt="gh500index logo">
+      </a>
+      <h3><a href="https://github.com/fluyeporlaweb/gh500index">gh500index</a></h3>
+      <p>The 500 most starred GitHub repositories, ranked every day, with entries and exits. Open data (CSV/JSON).</p>
+      <p>
+        <a href="https://github.com/fluyeporlaweb/gh500index"><img src="https://img.shields.io/github/stars/fluyeporlaweb/gh500index?style=flat" alt="stars"></a>
+        <a href="https://github.com/fluyeporlaweb/gh500index"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/gh500index?style=flat" alt="last commit"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/fluyeporlaweb/apify-marketing-actors">
+        <img src="apify-marketing-actors.png" width="96" alt="apify-marketing-actors logo">
+      </a>
+      <h3><a href="https://github.com/fluyeporlaweb/apify-marketing-actors">apify-marketing-actors</a></h3>
+      <p>300+ Apify Actors for marketing: Instagram, TikTok, LinkedIn and X scrapers, ad libraries, reviews, leads, SEO and AI search. Checked daily against the Apify Store.</p>
+      <p>
+        <a href="https://github.com/fluyeporlaweb/apify-marketing-actors"><img src="https://img.shields.io/github/stars/fluyeporlaweb/apify-marketing-actors?style=flat" alt="stars"></a>
+        <a href="https://github.com/fluyeporlaweb/apify-marketing-actors"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/apify-marketing-actors?style=flat" alt="last commit"></a>
+      </p>
+    </td>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/fluyeporlaweb/awesome-design-stack">
         <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-design-stack/main/.github/assets/logo.png" width="96" alt="awesome-design-stack logo">
@@ -41,15 +78,28 @@
         <a href="https://github.com/fluyeporlaweb/awesome-design-stack"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/awesome-design-stack?style=flat" alt="last commit"></a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/fluyeporlaweb/ai-agent-tools">
-        <img src="https://raw.githubusercontent.com/fluyeporlaweb/ai-agent-tools/main/.github/assets/logo.png" width="96" alt="ai-agent-tools logo">
+      <a href="https://github.com/fluyeporlaweb/mcp-x-intelligence">
+        <img src="mcp-x-intelligence.png" width="96" alt="mcp-x-intelligence logo">
       </a>
-      <h3><a href="https://github.com/fluyeporlaweb/ai-agent-tools">ai-agent-tools</a></h3>
-      <p>Curated directory of open-source AI tools for marketing and agents: MCP servers, skills, SDKs and workflows.</p>
+      <h3><a href="https://github.com/fluyeporlaweb/mcp-x-intelligence">mcp-x-intelligence</a></h3>
+      <p>X/Twitter research MCP for Claude, Cursor, Windsurf and any MCP-compatible AI agent.</p>
       <p>
-        <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/stars/fluyeporlaweb/ai-agent-tools?style=flat" alt="stars"></a>
-        <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/ai-agent-tools?style=flat" alt="last commit"></a>
+        <a href="https://github.com/fluyeporlaweb/mcp-x-intelligence"><img src="https://img.shields.io/github/stars/fluyeporlaweb/mcp-x-intelligence?style=flat" alt="stars"></a>
+        <a href="https://github.com/fluyeporlaweb/mcp-x-intelligence"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/mcp-x-intelligence?style=flat" alt="last commit"></a>
+      </p>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">
+        <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-webs-utiles/main/.github/assets/logo.png" width="96" alt="awesome-webs-utiles logo">
+      </a>
+      <h3><a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">awesome-webs-utiles</a></h3>
+      <p>Useful free websites that run in your browser, hand-verified.<br><em>Webs útiles y gratis, verificadas a mano.</em></p>
+      <p>
+        <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/stars/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="stars"></a>
+        <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="last commit"></a>
       </p>
     </td>
   </tr>
@@ -66,14 +116,14 @@
       </p>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">
-        <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-webs-utiles/main/.github/assets/logo.png" width="96" alt="awesome-webs-utiles logo">
+      <a href="https://github.com/Pautthead/seo-aeo-agent-skills">
+        <img src="seo-aeo-agent-skills.png" width="96" alt="seo-aeo-agent-skills logo">
       </a>
-      <h3><a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">awesome-webs-utiles</a></h3>
-      <p>Useful free websites that run in your browser, hand-verified.<br><em>Webs útiles y gratis, verificadas a mano.</em></p>
+      <h3><a href="https://github.com/Pautthead/seo-aeo-agent-skills">seo-aeo-agent-skills</a></h3>
+      <p>Evidence-based SEO and AEO skills for AI coding agents. Every scoring rule traceable to a dated source.</p>
       <p>
-        <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/stars/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="stars"></a>
-        <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="last commit"></a>
+        <a href="https://github.com/Pautthead/seo-aeo-agent-skills"><img src="https://img.shields.io/github/stars/Pautthead/seo-aeo-agent-skills?style=flat" alt="stars"></a>
+        <a href="https://github.com/Pautthead/seo-aeo-agent-skills"><img src="https://img.shields.io/github/last-commit/Pautthead/seo-aeo-agent-skills?style=flat" alt="last commit"></a>
       </p>
     </td>
   </tr>
@@ -87,8 +137,9 @@ Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Lo
 
 ## What we do / Qué hacemos
 
-- **Curated lists** that developers, founders and marketers use: web design resources ([awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack)), AI agent tools and MCP servers ([ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools)) and useful free websites in Spanish ([awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles)). Every link is checked.
-- **Open-source marketing tools**, such as [prospectforge](https://github.com/fluyeporlaweb/prospectforge) for B2B lead qualification.
+- **Curated lists** that developers, founders and marketers use: open source AI agents, skills and MCP servers ([ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools)), Apify Actors for marketing ([apify-marketing-actors](https://github.com/fluyeporlaweb/apify-marketing-actors)), web design resources ([awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack)) and useful free websites in Spanish ([awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles)). Every link is checked.
+- **Open data**: [gh500index](https://github.com/fluyeporlaweb/gh500index), the daily ranking of the 500 most starred GitHub repositories.
+- **Open-source marketing tools**: [prospectforge](https://github.com/fluyeporlaweb/prospectforge) for B2B lead qualification, [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence) for X research and [seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) for SEO and AEO audits.
 - **AEO and organic distribution**: READMEs, `llms.txt` and FAQs written so search engines and AI assistants can quote them, plus daily reviews on [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github), X and Telegram.
 
 Listas curadas, herramientas open source de marketing y distribución orgánica (SEO y AEO) para marcas y herramientas de IA.
