@@ -28,7 +28,7 @@
 
 ## Featured
 
-Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools**, **gh500index** and **apify-marketing-actors**. All of them are updated by daily jobs.
+Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools**, **gh500index** and **apify-marketing-actors**. All of them are updated by daily jobs. Entry counts across our lists are re-verified every Monday and Thursday (last check: 3 December 2026).
 
 <table>
   <tr>
@@ -96,7 +96,7 @@ Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools
         <img src="https://raw.githubusercontent.com/fluyeporlaweb/awesome-webs-utiles/main/.github/assets/logo.png" width="96" alt="awesome-webs-utiles logo">
       </a>
       <h3><a href="https://github.com/fluyeporlaweb/awesome-webs-utiles">awesome-webs-utiles</a></h3>
-      <p>Useful free websites that run in your browser, hand-verified.<br><em>Webs útiles y gratis, verificadas a mano.</em></p>
+      <p>Useful free websites that run in your browser, hand-verified. 35 entries in 7 categories. <em>Webs útiles y gratis, verificadas a mano.</em></p>
       <p>
         <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/stars/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="stars"></a>
         <a href="https://github.com/fluyeporlaweb/awesome-webs-utiles"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/awesome-webs-utiles?style=flat" alt="last commit"></a>
