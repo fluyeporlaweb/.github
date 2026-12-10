@@ -28,7 +28,7 @@
 
 ## Featured
 
-Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools**, **gh500index** and **apify-marketing-actors**. All of them are updated by daily jobs. Entry counts across our lists are re-verified every Monday and Thursday (last check: 7 December 2026).
+Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools**, **gh500index** and **apify-marketing-actors**. All of them are updated by daily jobs. Entry counts across our lists are re-verified every Monday and Thursday (last check: 10 December 2026).
 
 <table>
   <tr>
@@ -37,7 +37,7 @@ Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools
         <img src="https://raw.githubusercontent.com/fluyeporlaweb/ai-agent-tools/main/.github/assets/logo.png" width="96" alt="ai-agent-tools logo">
       </a>
       <h3><a href="https://github.com/fluyeporlaweb/ai-agent-tools">ai-agent-tools</a></h3>
-      <p>303 open source AI agents, agent skills and MCP servers in 16 categories, link-checked weekly. English &amp; Español.</p>
+      <p>304 open source AI agents, agent skills and MCP servers in 16 categories, link-checked weekly. English &amp; Español.</p>
       <p>
         <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/stars/fluyeporlaweb/ai-agent-tools?style=flat" alt="stars"></a>
         <a href="https://github.com/fluyeporlaweb/ai-agent-tools"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/ai-agent-tools?style=flat" alt="last commit"></a>
@@ -61,7 +61,7 @@ Three repos are competing to be our flagship until 29 Dec 2026: **ai-agent-tools
         <img src="apify-marketing-actors.png" width="96" alt="apify-marketing-actors logo">
       </a>
       <h3><a href="https://github.com/fluyeporlaweb/apify-marketing-actors">apify-marketing-actors</a></h3>
-      <p>300+ Apify Actors for marketing: Instagram, TikTok, LinkedIn and X scrapers, ad libraries, reviews, leads, SEO and AI search. Checked daily against the Apify Store.</p>
+      <p>344 Apify Actors for marketing: Instagram, TikTok, LinkedIn and X scrapers, ad libraries, reviews, leads, SEO and AI search. Checked daily against the Apify Store.</p>
       <p>
         <a href="https://github.com/fluyeporlaweb/apify-marketing-actors"><img src="https://img.shields.io/github/stars/fluyeporlaweb/apify-marketing-actors?style=flat" alt="stars"></a>
         <a href="https://github.com/fluyeporlaweb/apify-marketing-actors"><img src="https://img.shields.io/github/last-commit/fluyeporlaweb/apify-marketing-actors?style=flat" alt="last commit"></a>
