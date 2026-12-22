@@ -1,46 +1,32 @@
-<p align="center">
+<div align="center">
   <img src="logo.png" width="128" alt="fluyeporlaweb">
-</p>
+  <h1>fluyeporlaweb</h1>
+  <p><a href="https://fluyeporlaweb.com/?src=github">Directorio / Directory</a> · <a href="https://fluyeporlaweb.com/enviar/?src=github">Enviar proyecto / Submit project</a> · <a href="https://t.me/fluyeporlaweb">Telegram (+1.900)</a> · <a href="https://x.com/fluyeporlaweb">X</a></p>
+</div>
 
-<h1 align="center">fluyeporlaweb</h1>
+**EN:** A curated Spanish-language directory of AI tools, open-source repositories, and agents for creating and positioning digital projects, including websites, automation, and SEO/AEO.
 
-<p align="center"><strong>Open AI Web &amp; Agent Lab</strong></p>
-
-<p align="center">
-  Open systems, design without AI slop and skills for coding agents.<br>
-  <em>Sistemas abiertos, diseño sin slop de IA y skills para agentes.</em>
-</p>
-
-<p align="center">
-  <a href="https://fluyeporlaweb.com/?src=github">Web</a>
-  &nbsp;·&nbsp;
-  <a href="https://fluyeporlaweb.com/kits/?src=github">Kits Pro</a>
-  &nbsp;·&nbsp;
-  <a href="https://fluyeporlaweb.com/sponsor/?src=github">Sponsor</a>
-  &nbsp;·&nbsp;
-  <a href="https://t.me/fluyeporlaweb">Telegram (+1.900)</a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/fluyeporlaweb">X</a>
-</p>
+**ES:** Directorio curado en español de herramientas IA, repositorios open source y agentes para crear y posicionar proyectos digitales, como webs, automatización y SEO/AEO.
 
 ## Core repos / Repos pilares
 
-| Repo | What it is / Qué es | Use it / Úsalo |
+| Repo | What it is / Qué es | Use it / Úsalo para |
 |---|---|---|
-| [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) | 430 web design resources (EN/ES, CC0) plus the `design-audit` skill to strip AI slop from interfaces. | `npx skills add fluyeporlaweb/awesome-design-stack` |
-| [seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) | Evidence-based SEO and AEO skills for AI coding agents. Every scoring rule traceable to a dated source. | `npx skills add Pautthead/seo-aeo-agent-skills` |
-| [gh500index](https://github.com/fluyeporlaweb/gh500index) | The 500 most starred GitHub repositories, ranked daily. Open data in CSV and JSON. | [`data/latest.json`](https://github.com/fluyeporlaweb/gh500index/tree/main/data) |
+| [Pautthead/seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) | Evidence-based SEO/AEO skills for agents. / Skills SEO/AEO basadas en evidencia para agentes. | Add them to an agent workflow: `npx skills add Pautthead/seo-aeo-agent-skills`. / Añádelas al flujo de un agente: `npx skills add Pautthead/seo-aeo-agent-skills`. |
+| [fluyeporlaweb/gh500index](https://github.com/fluyeporlaweb/gh500index) | The 500 most-starred GitHub repositories, with a daily ranking and open CSV/JSON data. / Los 500 repos con más estrellas de GitHub, con ranking diario y datos abiertos CSV/JSON. | Discover relevant projects and analyze repository trends. / Descubre proyectos relevantes y analiza tendencias. |
+| [fluyeporlaweb/apify-marketing-actors](https://github.com/fluyeporlaweb/apify-marketing-actors) | 340+ marketing Apify Actors reviewed daily. / Más de 340 Apify Actors para marketing revisados a diario. | Automate research, extraction, content, and marketing workflows. / Automatiza investigación, extracción, contenidos y marketing. |
+| [fluyeporlaweb/ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) | A curated directory of open-source AI agents, skills, and MCP servers. / Directorio curado de agentes IA open source, skills y servidores MCP. | Find reusable components for AI and automation projects. / Encuentra componentes reutilizables para proyectos de IA y automatización. |
 
-## Work with Fluye / Trabaja con Fluye
+## Submit your project / Envía tu proyecto
 
-- **[Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github)**: paid packs of agent skills, design systems and templates built on these repos. / Packs de pago con skills para agentes, sistemas de diseño y plantillas.
-- **[Sponsorship](https://fluyeporlaweb.com/sponsor/?src=github)**: self-serve and 100 % async, public pricing, no calls. / Patrocinios self-serve y 100 % asíncronos, precios públicos, sin llamadas.
-- **[Telegram community](https://t.me/fluyeporlaweb)**: +1.900 members, daily reviews of AI tools, repos and websites. / +1.900 miembros, reviews diarias de herramientas IA, repos y webs.
+**EN:** You can submit an AI tool or open-source repository at [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github). Submission is 100% asynchronous. Open-source projects enter a free queue; paid options receive a faster review.
 
-## Links
+**ES:** Puedes enviar una herramienta IA o un repositorio open source desde [fluyeporlaweb.com/enviar](https://fluyeporlaweb.com/enviar/?src=github). El envío es 100 % asíncrono. Los proyectos open source entran en una cola gratuita y las opciones de pago reciben una revisión rápida.
 
-- Web: [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github)
-- X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
-- Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
-- YouTube: [@fluyeporlaweb](https://www.youtube.com/@fluyeporlaweb)
-- Email: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
+## Links / Enlaces
+
+- **Web:** [https://fluyeporlaweb.com/?src=github](https://fluyeporlaweb.com/?src=github)
+- **X:** [@fluyeporlaweb](https://x.com/fluyeporlaweb)
+- **Telegram:** [Telegram (+1.900)](https://t.me/fluyeporlaweb)
+- **YouTube:** [@fluyeporlaweb](https://www.youtube.com/@fluyeporlaweb)
+- **Email:** [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
